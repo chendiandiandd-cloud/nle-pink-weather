@@ -1,0 +1,37 @@
+{
+  "size": [
+    720,
+    960
+  ],
+  "frames": 90,
+  "fps": 30,
+  "words": [
+    "gelato",
+    "afternoon",
+    "pink pink",
+    "Weather Unavailable",
+    "The Weather app isn’t connected to the internet to view weather.",
+    "Check your connection, then try again.",
+    "Go to Settings"
+  ],
+  "name": "粉色天气双拼",
+  "slug": "nle-pink-weather",
+  "qa": [
+    2,
+    17,
+    30,
+    45,
+    63,
+    82
+  ],
+  "slots": 1,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0
+  ]
+}
